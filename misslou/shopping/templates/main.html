@@ -1,0 +1,105 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miss Lou Convenience Store</title>
+  <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="brand" href="{% url 'home' %}">🏪 Miss Lou Store</a>
+
+  <ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <ul class="auth-links">
+    {% if user.is_authenticated %}
+      <li><span class="username">👤 {{ user.username }}</span></li>
+      <li><a class="btn-login" href="{% url 'logout' %}">Logout</a></li>
+    {% else %}
+      <li><a class="btn-login" href="{% url 'login' %}">Login</a></li>
+      <li><a class="btn-signup" href="{% url 'register' %}">Sign Up</a></li>
+    {% endif %}
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Miss Lou Convenience Store</h1>
+  <p>Your everyday essentials is now available online.</p>
+  <div class="hero-buttons">
+    <a href="#" class="btn-shop">🛒 Shop Now</a>
+    <a href="#features" class="btn-learn">Learn More</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="bg-light" id="features">
+  <h2 class="section-title">Why Shop With Us?</h2>
+  <div class="cards-grid">
+    <div class="card-box">
+      <div class="icon">🚴</div>
+      <p class="label">Home Delivery</p>
+      <p class="desc">Free on orders ₱500+</p>
+    </div>
+    <div class="card-box">
+      <div class="icon">🏪</div>
+      <p class="label">Store Pickup</p>
+      <p class="desc">Always free</p>
+    </div>
+    <div class="card-box">
+      <div class="icon">💳</div>
+      <p class="label">Easy Payment</p>
+      <p class="desc">Cash, GCash, Maya</p>
+    </div>
+    <div class="card-box">
+      <div class="icon">⭐</div>
+      <p class="label">Fresh Products</p>
+      <p class="desc">Quality guaranteed</p>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <h2 class="section-title">What We Sell</h2>
+  <div class="cat-grid">
+    <div class="cat-box"><div class="icon">🥤</div><p class="label">Beverages</p></div>
+    <div class="cat-box"><div class="icon">🍪</div><p class="label">Snacks</p></div>
+    <div class="cat-box"><div class="icon">🍞</div><p class="label">Bread</p></div>
+    <div class="cat-box"><div class="icon">🥫</div><p class="label">Canned Goods</p></div>
+    <div class="cat-box"><div class="icon">🥚</div><p class="label">Dairy & Eggs</p></div>
+    <div class="cat-box"><div class="icon">🍜</div><p class="label">Noodles</p></div>
+    <div class="cat-box"><div class="icon">🧂</div><p class="label">Condiments</p></div>
+    <div class="cat-box"><div class="icon">🧴</div><p class="label">Personal Care</p></div>
+    <div class="cat-box"><div class="icon">🏠</div><p class="label">Household</p></div>
+    <div class="cat-box"><div class="icon">❄️</div><p class="label">Frozen Foods</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="bg-light" id="contact">
+  <h2 class="section-title">Find Us</h2>
+  <div class="contact-box">
+    <p>📍 Purok 6 Saray, Iligan City, LDN, Philippines</p>
+    <p>📞 09161898071</p>
+    <p>🕐 9:00 AM – 10:00 PM Daily</p>
+    <p>📧 misslou@gmail.com</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  🏪 Miss Lou Convenience Store &nbsp;|&nbsp; © 2024 All rights reserved.
+</footer>
+
+</body>
+</html>

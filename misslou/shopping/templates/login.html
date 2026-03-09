@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Miss Lou Store</title>
+  <link rel="stylesheet" href="{% static 'login.css' %}">
+</head>
+<body>
+
+<div class="page">
+  <div class="box">
+
+    <h2>Welcome Back</h2>
+    <p>Login to your Miss Lou account</p>
+
+    {% if messages %}
+      {% for msg in messages %}
+      <div class="msg-error">{{ msg }}</div>
+      {% endfor %}
+    {% endif %}
+
+    <form method="post">
+      {% csrf_token %}
+
+      <div class="field">
+        <label>Username</label>
+        <input type="text" name="username" placeholder="Enter username" required>
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="box-footer">
+      No account yet? <a href="{% url 'register' %}">Register here</a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

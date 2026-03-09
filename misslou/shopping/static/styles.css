@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  background: #f5f5f5;
+}
+
+/* ── NAVBAR ── */
+.navbar {
+  background: #2c3e50;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar .brand {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar .nav-links,
+.navbar .auth-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+}
+
+.navbar .nav-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+.btn-login {
+  padding: 6px 16px;
+  border: 2px solid white;
+  border-radius: 4px;
+  color: white;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.btn-signup {
+  padding: 6px 16px;
+  background: #f39c12;
+  border-radius: 4px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.username {
+  color: #f39c12;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* HERO */
+.hero {
+  background: #2c3e50;
+  color: white;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-buttons {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-shop {
+  padding: 10px 28px;
+  background: #f39c12;
+  color: white;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-learn {
+  padding: 10px 28px;
+  border: 2px solid white;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 40px;
+}
+
+.bg-light {
+  background: #f0f2f5;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 36px;
+}
+
+/* FEATURE CARDS */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* CATEGORY GRID */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* SHARED CARD STYLE */
+.card-box,
+.cat-box {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+}
+
+.card-box .icon,
+.cat-box .icon {
+  font-size: 2rem;
+}
+
+.card-box .label,
+.cat-box .label {
+  font-weight: 600;
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: #2c3e50;
+}
+
+.card-box .desc {
+  font-size: 0.78rem;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* ── CONTACT ── */
+.contact-box {
+  background: white;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.contact-box p {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+/* FOOTER */
+footer {
+  background: #2c3e50;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+}
+
+/* REGISTER */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 32px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.box h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.box p {
+  font-size: 0.85rem;
+  color: #888;
+  text-align: center;
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+.msg-error {
+  background: #fdecea;
+  color: #c0392b;
+  border-left: 3px solid #c0392b;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.field input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.field input:focus {
+  border-color: #2c3e50;
+}
+
+.field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+  resize: none;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.field textarea:focus {
+  border-color: #2c3e50;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #2c3e50;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.box-footer {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #888;
+  border-top: 1px solid #eee;
+  padding-top: 14px;
+}
+
+.box-footer a {
+  color: #2c3e50;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* END OF THE REGISTRATION CSS */
